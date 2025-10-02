@@ -1,0 +1,75 @@
+body{
+    background: #93c3eb;
+    font-family:Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    word-wrap: break-word;
+}
+
+/* Estilização dos titulos */
+h1{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+.rotulo{
+    font-size: 15px;
+}
+
+/* estilização da div dos inputs */
+#inputs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 40%;
+    border-radius: 10px;
+    margin: auto;
+    align-items: center;
+    font-size: 20px;
+}
+
+/* estilização dos inputs */
+.campo{
+   width: 100%;
+   padding: 15px;
+   border-radius: 10px;
+   border: none;
+   box-shadow: 4px 4px 4px;
+   margin-top: 10px;
+   margin-bottom: 25px;
+}
+
+/* estilização do botão */
+#botao_salv{
+    border: none;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    align-items: center;
+    color: #fff;
+    background: linear-gradient(30deg, rgb(4, 4, 51));
+    height: 55px;
+    width: 50%;
+}
+#botao_salv:hover{
+    text-decoration: underline;
+}
+
+/* Estilização do campo vazio */
+#vazio{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.produto-card{
+    flex-wrap: wrap;
+    margin: auto;
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: white;
+    margin-bottom: 20px;
+}

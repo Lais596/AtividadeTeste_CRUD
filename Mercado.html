@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estoque de mercado</title>
+    <link rel="stylesheet" href="./Mercado.css">
+</head>
+<body>
+
+  <header id="header">
+    <div>
+    <h1>Controle de estoque</h1>
+    </div>
+  </header>       
+
+  <div id="inputs">
+    <input type="hidden" id="oculto">
+    <label class="rotulo" for="" >Nome</label>
+    <input class="campo" id="nome" placeholder="Insira o nome do produto" type="text" required>
+
+    <label class="rotulo" for="" >Descrição</label>
+    <textarea class="campo" id="descricao" placeholder="Descreva brevemente o produto" required></textarea>
+
+    <label class="rotulo" for="" >Preço</label>
+    <input class="campo" id="preco" placeholder="Insira o preco" type="number" required>
+
+    <label class="rotulo" for="" >Quantidade</label>
+    <input class="campo" id="quantidade" placeholder="Insira a quantidade de estoque" type="number" required>
+        
+    <label class="rotulo" for="" >Categoria</label>
+    <input class="campo" id="categoria" placeholder="Insira a categoria" type="text" required> 
+    
+    <button class="btn" id="botao_salv">Salvar</button>
+  </div>  
+
+  
+
+  <h1>Produtos cadastrados</h1>
+
+  <div id="vazio" ></div>
+
+  <script src="./Mercado.js"></script>
+</body>
+</html>
